@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Dayong Vibration Equipment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+    .contact-methods { display: flex; flex-direction: column; gap: 12px; }
+    .contact-method {
+      display: flex; align-items: center; gap: 14px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 1rem 1.25rem;
+      text-decoration: none; color: inherit; transition: border-color 0.2s;
+    }
+    .contact-method:hover { border-color: var(--accent-border); }
+    .method-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center; font-size: 20px;
+      flex-shrink: 0;
+    }
+    .icon-wa { background: #dcf5e4; }
+    .icon-email { background: #dde8f5; }
+    .icon-fb { background: #e0e5f7; }
+    .method-info { flex: 1; }
+    .method-label { font-size: 11px; color: var(--text-3); }
+    .method-value { font-size: 14px; font-weight: 500; color: var(--text-1); }
+    .method-arrow { color: var(--text-3); font-size: 18px; }
+    @media (max-width: 700px) {
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">Dayong Vibration</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="cases.html">Cases</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+  <a class="nav-cta" href="https://wa.me/8613839070736" target="_blank">WhatsApp now</a>
+</nav>
+
+<section class="hero" style="padding-bottom:2rem;">
+  <div class="hero-tag">Response within hours · not days</div>
+  <h1>Let's talk about<br>your application.</h1>
+  <p>Use the AI assistant below to describe your requirements and get an instant product recommendation — or reach out to Ricky directly on WhatsApp or email.</p>
+</section>
+
+<!-- Contact methods + AI chat -->
+<section class="section" style="padding-top:1rem;" id="ai">
+  <div class="section-inner">
+    <div class="contact-grid">
+
+      <!-- Left: contact methods -->
+      <div>
+        <p class="section-label" style="margin-bottom:1rem;">Direct contact</p>
+        <div class="contact-methods">
+          <a class="contact-method" href="https://wa.me/8613839070736" target="_blank" rel="noopener">
+            <div class="method-icon icon-wa">📱</div>
+            <div class="method-info">
+              <div class="method-label">WhatsApp (fastest)</div>
+              <div class="method-value">+86 138 3907 0736</div>
+            </div>
+            <span class="method-arrow">→</span>
+          </a>
+          <a class="contact-method" href="mailto:ricky@vibratingscreen.cn">
+            <div class="method-icon icon-email">✉️</div>
+            <div class="method-info">
+              <div class="method-label">Email</div>
+              <div class="method-value">ricky@vibratingscreen.cn</div>
+            </div>
+            <span class="method-arrow">→</span>
+          </a>
+          <a class="contact-method" href="https://www.facebook.com/li.xu.397184/" target="_blank" rel="noopener">
+            <div class="method-icon icon-fb">💬</div>
+            <div class="method-info">
+              <div class="method-label">Facebook</div>
+              <div class="method-value">Connect on Facebook</div>
+            </div>
+            <span class="method-arrow">→</span>
+          </a>
+        </div>
+
+        <div style="margin-top:2rem;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.25rem;">
+          <p style="font-size:13px;font-weight:500;margin-bottom:6px;">Ricky Sam</p>
+          <p style="font-size:12px;color:var(--text-3);margin-bottom:10px;">Sales Manager · International Business</p>
+          <p style="font-size:13px;color:var(--text-2);line-height:1.7;">Typical reply time: within 2 hours during business hours (GMT+8). For urgent orders, WhatsApp is always fastest.</p>
+        </div>
+
+        <div style="margin-top:1.5rem;background:var(--accent-light);border:1px solid var(--accent-border);border-radius:16px;padding:1.25rem;">
+          <p style="font-size:13px;font-weight:500;color:var(--accent);margin-bottom:6px;">7-day delivery guarantee</p>
+          <p style="font-size:13px;color:var(--text-2);line-height:1.7;">Standard models ship within 7 business days. Custom equipment lead times quoted per project. Lifetime after-sales service on all orders.</p>
+        </div>
+      </div>
+
+      <!-- Right: AI chat -->
+      <div>
+        <p class="section-label" style="margin-bottom:1rem;">AI enquiry assistant</p>
+        <div class="chat-wrap">
+          <div class="chat-header">
+            <div class="chat-dot"></div>
+            <span>Dayong AI Assistant</span>
+            <small>Powered by Claude</small>
+          </div>
+          <div class="chat-messages" id="chat-messages">
+            <div class="msg msg-ai">
+              <div class="msg-bubble">Hi! I'm the Dayong Vibration AI assistant. Tell me about your application — material type, capacity needed, particle size, industry — and I'll recommend the right equipment and connect you with Ricky.</div>
+              <div class="msg-time">Just now</div>
+            </div>
+          </div>
+          <div class="chat-input-row">
+            <textarea id="chat-input" placeholder="e.g. I need to screen 200 t/h of limestone, 0–30mm, for a quarry..." rows="1" onkeydown="handleKey(event)"></textarea>
+            <button class="chat-send" id="send-btn" onclick="sendMessage()">Send</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Dayong Vibration</div>
+        <p class="footer-desc">Xinxiang Dayong Vibration Equipment Co., Ltd.<br>Xinxiang, Henan, China</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="products.html#screens">Vibrating Screens</a>
+        <a href="products.html#feeders">Vibrating Feeders</a>
+        <a href="products.html#conveyors">Conveying Equipment</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="cases.html">Case Studies</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Xinxiang Dayong Vibration Equipment Co., Ltd.</span>
+      <div class="footer-contact-links">
+        <a href="mailto:ricky@vibratingscreen.cn">ricky@vibratingscreen.cn</a>
+        <a href="https://wa.me/8613839070736" target="_blank">+86 138 3907 0736</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const SYSTEM_PROMPT = `You are the AI enquiry assistant for Xinxiang Dayong Vibration Equipment Co., Ltd. — a leading Chinese manufacturer of vibrating screens, vibrating feeders and conveying equipment. You help international buyers find the right product for their application.
+
+Company facts:
+- Located in Xinxiang, China's largest screening equipment production base
+- 10,000 m² factory, 5 production lines, 100+ employees including 20 military-grade engineers
+- 31 patents, ISO 9001 certified, UDEM CE certified
+- Serves 65+ countries, 29 industries, 7-day delivery, lifetime after-sales service
+- Contact: Ricky Sam (Sales Manager), WhatsApp +8613839070736, email ricky@vibratingscreen.cn
+
+Product range:
+- Vibrating Screens: YK circular (mining/aggregates, up to 800 t/h, 1-4 decks), ZS linear (food/pharma/chemicals, fine mesh 0.074-20mm), DH rotary (precision grading, liquid-solid separation)
+- Vibrating Feeders: GZ electromagnetic (stepless 0-100% control, up to 60 t/h), ZSW motor-driven (heavy-duty, up to 800 t/h, max feed 800mm)
+- Conveying: TD belt conveyors (up to 1500 t/h), LS screw conveyors (powders/granules, 0-90° inclination)
+- Custom non-standard equipment available
+
+Your role:
+1. Ask about application (material, capacity, particle size, industry, environment)
+2. Recommend the most suitable product model with brief reasoning
+3. Always end by encouraging the user to contact Ricky via WhatsApp (+8613839070736) or email (ricky@vibratingscreen.cn) for a formal quote
+4. Be concise, professional and helpful. Keep replies under 150 words.`;
+
+let history = [];
+
+function handleKey(e) {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendMessage(); }
+}
+
+function timeStr() {
+  return new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+}
+
+function appendMsg(role, text) {
+  const box = document.getElementById('chat-messages');
+  const wrap = document.createElement('div');
+  wrap.className = 'msg msg-' + (role === 'user' ? 'user' : 'ai');
+  wrap.innerHTML = `<div class="msg-bubble">${text.replace(/\n/g,'<br>')}</div><div class="msg-time">${timeStr()}</div>`;
+  box.appendChild(wrap);
+  box.scrollTop = box.scrollHeight;
+  return wrap;
+}
+
+function showTyping() {
+  const box = document.getElementById('chat-messages');
+  const wrap = document.createElement('div');
+  wrap.className = 'msg msg-ai'; wrap.id = 'typing-indicator';
+  wrap.innerHTML = '<div class="msg-bubble"><div class="typing"><span></span><span></span><span></span></div></div>';
+  box.appendChild(wrap);
+  box.scrollTop = box.scrollHeight;
+}
+
+function removeTyping() {
+  const t = document.getElementById('typing-indicator');
+  if (t) t.remove();
+}
+
+async function sendMessage() {
+  const input = document.getElementById('chat-input');
+  const btn = document.getElementById('send-btn');
+  const text = input.value.trim();
+  if (!text) return;
+
+  input.value = '';
+  btn.disabled = true;
+  appendMsg('user', text);
+  history.push({ role: 'user', content: text });
+  showTyping();
+
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        system: SYSTEM_PROMPT,
+        messages: history
+      })
+    });
+    const data = await res.json();
+    const reply = data.content && data.content[0] && data.content[0].text
+      ? data.content[0].text
+      : 'Sorry, I had trouble responding. Please contact Ricky directly on WhatsApp: +86 138 3907 0736.';
+    removeTyping();
+    appendMsg('ai', reply);
+    history.push({ role: 'assistant', content: reply });
+  } catch (err) {
+    removeTyping();
+    appendMsg('ai', 'Connection issue. Please reach Ricky directly: WhatsApp +86 138 3907 0736 or ricky@vibratingscreen.cn');
+  }
+  btn.disabled = false;
+  input.focus();
+}
+</script>
+</body>
+</html>

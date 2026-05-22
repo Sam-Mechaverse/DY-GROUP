@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Dayong Vibration Equipment</title>
+  <meta name="description" content="Vibrating screens, feeders and conveying equipment. ISO 9001 & CE certified. Full specifications and custom solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .filter-bar {
+      display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 2rem;
+    }
+    .filter-btn {
+      font-size: 13px; font-weight: 500; color: var(--text-2);
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 100px; padding: 6px 16px; cursor: pointer;
+      transition: all 0.15s;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--accent-light); border-color: var(--accent-border); color: var(--accent);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .param-table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    .param-table td {
+      font-size: 12px; padding: 4px 0; vertical-align: top;
+      border-bottom: 1px solid var(--bg);
+    }
+    .param-table td:first-child { color: var(--text-3); width: 55%; }
+    .param-table td:last-child { color: var(--text-1); font-weight: 500; }
+    .section-anchor { scroll-margin-top: calc(var(--nav-h) + 1rem); }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">Dayong Vibration</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="about.html">About</a>
+    <a href="cases.html">Cases</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <a class="nav-cta" href="contact.html">Get a Quote</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero" style="padding-bottom:2rem;">
+  <div class="hero-tag">31 patents · ISO 9001 · CE certified</div>
+  <h1>Our product range</h1>
+  <p>Vibrating screens, feeders and conveying systems built for precision, durability and 7-day delivery. Browse by category or request a custom solution.</p>
+</section>
+
+<!-- Filter -->
+<section class="section" style="padding-top:1rem;padding-bottom:0;">
+  <div class="section-inner">
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProducts('all',this)">All products</button>
+      <button class="filter-btn" onclick="filterProducts('screen',this)">Vibrating Screens</button>
+      <button class="filter-btn" onclick="filterProducts('feeder',this)">Vibrating Feeders</button>
+      <button class="filter-btn" onclick="filterProducts('conveyor',this)">Conveying Equipment</button>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="section" id="screens" style="padding-top:1.5rem;">
+  <div class="section-inner section-anchor">
+    <p class="section-label">Vibrating screens</p>
+    <h2 class="section-title">High-efficiency separation & classification</h2>
+    <p class="section-sub">From single-deck scalping to multi-deck precision grading — for capacities up to 800 t/h.</p>
+    <div class="product-grid" id="product-grid">
+
+      <div class="product-card" data-cat="screen">
+        <div class="product-img">⬡</div>
+        <div class="product-body">
+          <h3>Circular Vibrating Screen (YK series)</h3>
+          <p>Heavy-duty circular motion for mining and quarrying. Robust eccentric shaft exciter, easy mesh replacement.</p>
+          <table class="param-table">
+            <tr><td>Layers</td><td>1 – 4 decks</td></tr>
+            <tr><td>Capacity</td><td>up to 800 t/h</td></tr>
+            <tr><td>Screen area</td><td>1.2 – 36 m²</td></tr>
+            <tr><td>Mesh opening</td><td>0.074 – 150 mm</td></tr>
+          </table>
+          <div class="product-specs" style="margin-top:12px;">
+            <span class="spec-tag">Mining</span>
+            <span class="spec-tag">Aggregates</span>
+            <span class="spec-tag">Coal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="screen">
+        <div class="product-img">⬡</div>
+        <div class="product-body">
+          <h3>Linear Vibrating Screen (ZS series)</h3>
+          <p>Dual vibrating motors for linear motion. Ideal for fine-mesh grading of powders, granules and food products.</p>
+          <table class="param-table">
+            <tr><td>Layers</td><td>1 – 6 decks</td></tr>
+            <tr><td>Capacity</td><td>up to 50 t/h</td></tr>
+            <tr><td>Mesh opening</td><td>0.074 – 20 mm</td></tr>
+            <tr><td>Applications</td><td>Food, pharma, chemicals</td></tr>
+          </table>
+          <div class="product-specs" style="margin-top:12px;">
+            <span class="spec-tag">Food</span>
+            <span class="spec-tag">Pharma</span>
+            <span class="spec-tag">Chemicals</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="screen">
+        <div class="product-img">⬡</div>
+        <div class="product-body">
+          <h3>Rotary Vibrating Screen (DH series)</h3>
+          <p>Three-dimensional elliptical motion for high-precision grading and liquid-solid separation.</p>
+          <table class="param-table">
+            <tr><td>Layers</td><td>1 – 5 decks</td></tr>
+            <tr><td>Screen diameter</td><td>400 – 2,000 mm</td></tr>
+            <tr><td>Mesh opening</td><td>0.05 – 10 mm</td></tr>
+            <tr><td>Motor power</td><td>0.18 – 2.2 kW</td></tr>
+          </table>
+          <div class="product-specs" style="margin-top:12px;">
+            <span class="spec-tag">Fine grading</span>
+            <span class="spec-tag">Liquid-solid</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="feeder">
+        <div class="product-img">⟹</div>
+        <div class="product-body">
+          <h3>Electromagnetic Vibrating Feeder (GZ series)</h3>
+          <p>Precise, stepless flow control from storage hoppers to downstream equipment. Low energy consumption.</p>
+          <table class="param-table">
+            <tr><td>Capacity</td><td>up to 60 t/h</td></tr>
+            <tr><td>Trough length</td><td>300 – 1,500 mm</td></tr>
+            <tr><td>Control</td><td>Stepless 0–100%</td></tr>
+            <tr><td>Power</td><td>0.04 – 0.45 kW</td></tr>
+          </table>
+          <div class="product-specs" style="margin-top:12px;">
+            <span class="spec-tag">Hoppers</span>
+            <span class="spec-tag">Crushers</span>
+            <span class="spec-tag">Conveyors</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="feeder">
+        <div class="product-img">⟹</div>
+        <div class="product-body">
+          <h3>Motor Vibrating Feeder (ZSW series)</h3>
+          <p>Heavy-duty continuous feeding for primary crushers and bulk material handling lines. Grizzly bar option available.</p>
+          <table class="param-table">
+            <tr><td>Capacity</td><td>up to 800 t/h</td></tr>
+            <tr><td>Trough size</td><td>300×900 – 1,500×6,000 mm</td></tr>
+            <tr><td>Max feed size</td><td>up to 800 mm</td></tr>
+            <tr><td>Power</td><td>1.5 – 30 kW</td></tr>
+          </table>
+          <div class="product-specs" style="margin-top:12px;">
+            <span class="spec-tag">Mining</span>
+            <span class="spec-tag">Crushing plants</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="conveyor">
+        <div class="product-img">⇉</div>
+        <div class="product-body">
+          <h3>Belt Conveyor (TD series)</h3>
+          <p>Flat and inclined belt conveyors for continuous bulk material transport. Widths from 400 to 2,000 mm.</p>
+          <table class="param-table">
+            <tr><td>Capacity</td><td>up to 1,500 t/h</td></tr>
+            <tr><td>Belt width</td><td>400 – 2,000 mm</td></tr>
+            <tr><td>Conveying length</td><td>up to 1,500 m</td></tr>
+            <tr><td>Inclination</td><td>0° – 18°</td></tr>
+          </table>
+          <div class="product-specs" style="margin-top:12px;">
+            <span class="spec-tag">Bulk materials</span>
+            <span class="spec-tag">Mining</span>
+            <span class="spec-tag">Ports</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="conveyor">
+        <div class="product-img">⇉</div>
+        <div class="product-body">
+          <h3>Screw Conveyor (LS series)</h3>
+          <p>Enclosed transport of powders, granules and sludge. Horizontal, inclined and vertical configurations.</p>
+          <table class="param-table">
+            <tr><td>Capacity</td><td>up to 280 m³/h</td></tr>
+            <tr><td>Screw diameter</td><td>100 – 1,250 mm</td></tr>
+            <tr><td>Length</td><td>up to 70 m</td></tr>
+            <tr><td>Inclination</td><td>0° – 90°</td></tr>
+          </table>
+          <div class="product-specs" style="margin-top:12px;">
+            <span class="spec-tag">Powders</span>
+            <span class="spec-tag">Grain</span>
+            <span class="spec-tag">Chemicals</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="screen">
+        <div class="product-img" id="custom" style="font-size:32px;letter-spacing:-2px;">✦✦</div>
+        <div class="product-body">
+          <h3>Custom & non-standard equipment</h3>
+          <p>Tell us your process parameters — we'll engineer a solution to fit. From concept drawings to full commissioning support.</p>
+          <div class="product-specs" style="margin-top:12px;">
+            <span class="spec-tag">Any industry</span>
+            <span class="spec-tag">Full engineering support</span>
+          </div>
+          <a href="contact.html" class="card-tag" style="display:inline-block;margin-top:12px;text-decoration:none;">Enquire now →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-alt" style="text-align:center;padding-top:3rem;">
+  <div class="section-inner">
+    <h2 class="section-title">Not sure which model fits your process?</h2>
+    <p class="section-sub" style="margin:0 auto 1.5rem;">Use our AI enquiry assistant or contact Ricky directly — we'll recommend the right equipment for your application.</p>
+    <div class="btn-row">
+      <a class="btn-primary" href="contact.html#ai">Ask our AI assistant</a>
+      <a class="btn-secondary" href="https://wa.me/8613839070736" target="_blank" rel="noopener">WhatsApp Ricky</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Dayong Vibration</div>
+        <p class="footer-desc">Xinxiang Dayong Vibration Equipment Co., Ltd.<br>Xinxiang, Henan, China</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="#screens">Vibrating Screens</a>
+        <a href="#feeders">Vibrating Feeders</a>
+        <a href="#conveyors">Conveying Equipment</a>
+        <a href="#custom">Custom Solutions</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="cases.html">Case Studies</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Xinxiang Dayong Vibration Equipment Co., Ltd.</span>
+      <div class="footer-contact-links">
+        <a href="mailto:ricky@vibratingscreen.cn">ricky@vibratingscreen.cn</a>
+        <a href="https://wa.me/8613839070736" target="_blank">+86 138 3907 0736</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function filterProducts(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.product-card').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+</body>
+</html>

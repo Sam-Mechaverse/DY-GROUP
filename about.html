@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Dayong Vibration Equipment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px; margin-top: 1.5rem;
+    }
+    .cert-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 1.25rem; text-align: center;
+    }
+    .cert-icon { font-size: 30px; margin-bottom: 10px; }
+    .cert-card h3 { font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+    .cert-card p { font-size: 12px; color: var(--text-3); line-height: 1.6; }
+    .team-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 1.5rem; display: flex; gap: 1rem; align-items: flex-start;
+    }
+    .team-avatar {
+      width: 52px; height: 52px; border-radius: 50%;
+      background: var(--accent-light); border: 1px solid var(--accent-border);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif; font-size: 18px; color: var(--accent);
+      flex-shrink: 0;
+    }
+    .team-info h3 { font-size: 15px; font-weight: 500; margin-bottom: 3px; }
+    .team-info .role { font-size: 12px; color: var(--text-3); margin-bottom: 8px; }
+    .team-info p { font-size: 13px; color: var(--text-2); line-height: 1.7; }
+    .contact-links { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+    .contact-link {
+      font-size: 12px; font-weight: 500; color: var(--accent);
+      background: var(--accent-light); border: 1px solid var(--accent-border);
+      border-radius: 100px; padding: 4px 12px; text-decoration: none;
+      transition: background 0.15s;
+    }
+    .contact-link:hover { background: #d0e6db; }
+    .timeline { display: flex; flex-direction: column; gap: 1.25rem; }
+    .timeline-item { display: flex; gap: 1.25rem; align-items: flex-start; }
+    .timeline-year {
+      font-family: 'Playfair Display', serif; font-size: 18px; color: var(--accent);
+      min-width: 56px; padding-top: 2px;
+    }
+    .timeline-content { flex: 1; }
+    .timeline-content h4 { font-size: 14px; font-weight: 500; margin-bottom: 3px; }
+    .timeline-content p { font-size: 13px; color: var(--text-2); line-height: 1.7; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">Dayong Vibration</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html" class="active">About</a>
+    <a href="cases.html">Cases</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <a class="nav-cta" href="contact.html">Get a Quote</a>
+</nav>
+
+<section class="hero" style="padding-bottom:2rem;">
+  <div class="hero-tag">Xinxiang, China's screening equipment capital</div>
+  <h1>Built on precision.<br>Trusted worldwide.</h1>
+  <p>From a single production line to a 10,000 m² factory employing over 100 specialists — Dayong Vibration has grown by engineering products that outlast the competition.</p>
+</section>
+
+<!-- Stats -->
+<section class="section section-alt" style="padding-top:1.5rem;padding-bottom:1.5rem;">
+  <div class="section-inner">
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-num">31</div><div class="stat-label">Patents held</div></div>
+      <div class="stat"><div class="stat-num">65+</div><div class="stat-label">Countries served</div></div>
+      <div class="stat"><div class="stat-num">100+</div><div class="stat-label">Employees</div></div>
+      <div class="stat"><div class="stat-num">20</div><div class="stat-label">Specialist engineers</div></div>
+      <div class="stat"><div class="stat-num">5</div><div class="stat-label">Production lines</div></div>
+      <div class="stat"><div class="stat-num">10,000</div><div class="stat-label">m² factory floor</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Story -->
+<section class="section">
+  <div class="section-inner" style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;">
+    <div>
+      <p class="section-label">Our story</p>
+      <h2 class="section-title">From Xinxiang to every continent</h2>
+      <p style="font-size:15px;color:var(--text-2);line-height:1.8;margin-bottom:1rem;">
+        Dayong Vibration was founded in the heart of Xinxiang — China's undisputed centre of vibrating equipment manufacturing. From the very beginning, our focus was on engineering rather than volume: fewer models, done right.
+      </p>
+      <p style="font-size:15px;color:var(--text-2);line-height:1.8;margin-bottom:1rem;">
+        Our engineering team includes 20 specialists who previously worked in military-grade precision manufacturing — a background that instilled a zero-tolerance approach to quality and tolerance control.
+      </p>
+      <p style="font-size:15px;color:var(--text-2);line-height:1.8;">
+        Today we hold 31 patents, operate five production lines, and count clients in over 65 countries — from small family-owned quarries to Fortune 500 process industries.
+      </p>
+    </div>
+    <div>
+      <p class="section-label" style="margin-bottom:1rem;">Key milestones</p>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">Est.</div>
+          <div class="timeline-content">
+            <h4>Company founded in Xinxiang</h4>
+            <p>First production line established; focus on circular vibrating screens for local mining operations.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">ISO</div>
+          <div class="timeline-content">
+            <h4>ISO 9001 certification achieved</h4>
+            <p>Quality management system formalised across all production lines.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">CE</div>
+          <div class="timeline-content">
+            <h4>UDEM CE certification</h4>
+            <p>European conformity opens doors to EU, UK and broader international markets.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">31+</div>
+          <div class="timeline-content">
+            <h4>Patent portfolio established</h4>
+            <p>Continuous R&D programme yields 31 patents protecting proprietary vibration and screening technology.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">Now</div>
+          <div class="timeline-content">
+            <h4>65+ countries, 29 industries</h4>
+            <p>10,000 m² factory, five lines, over 100 employees. Global reach, factory-direct service.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <p class="section-label">Certifications & quality</p>
+    <h2 class="section-title">Every machine leaves certified</h2>
+    <p class="section-sub">Third-party verified quality — so you receive exactly what's on the datasheet.</p>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-icon">📜</div>
+        <h3>ISO 9001</h3>
+        <p>International quality management standard covering design, production and after-sales processes.</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🇪🇺</div>
+        <h3>UDEM CE</h3>
+        <p>European conformity certification. Required for equipment sold in EU and many global markets.</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🔬</div>
+        <h3>Military-grade engineering</h3>
+        <p>20 engineers trained to defence-industry precision standards — tolerance and reliability built in.</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">♾️</div>
+        <h3>Lifetime after-sales</h3>
+        <p>Spare parts, technical support and on-site assistance available for the lifetime of your equipment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact person -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label">Your contact</p>
+    <h2 class="section-title">Talk to a specialist, not a call centre</h2>
+    <p class="section-sub">Ricky Sam handles international enquiries directly — with the technical knowledge to match your application to the right equipment.</p>
+    <div class="team-card" style="max-width:520px;">
+      <div class="team-avatar">RS</div>
+      <div class="team-info">
+        <h3>Ricky Sam</h3>
+        <div class="role">Sales Manager — International Business</div>
+        <p>Over a decade of experience matching international clients to the right vibrating and conveying solutions. Fluent in the technical details, fast to respond.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="https://wa.me/8613839070736" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="contact-link" href="mailto:ricky@vibratingscreen.cn">Email</a>
+          <a class="contact-link" href="https://www.facebook.com/li.xu.397184/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Dayong Vibration</div>
+        <p class="footer-desc">Xinxiang Dayong Vibration Equipment Co., Ltd.<br>Xinxiang, Henan, China</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="products.html#screens">Vibrating Screens</a>
+        <a href="products.html#feeders">Vibrating Feeders</a>
+        <a href="products.html#conveyors">Conveying Equipment</a>
+        <a href="products.html#custom">Custom Solutions</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="cases.html">Case Studies</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Xinxiang Dayong Vibration Equipment Co., Ltd.</span>
+      <div class="footer-contact-links">
+        <a href="mailto:ricky@vibratingscreen.cn">ricky@vibratingscreen.cn</a>
+        <a href="https://wa.me/8613839070736" target="_blank">+86 138 3907 0736</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
